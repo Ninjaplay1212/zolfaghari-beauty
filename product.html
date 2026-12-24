@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جزئیات محصول — فروشگاه آرایشی و بهداشتی ذوالفقاری</title>
+  <meta name="description" content="مشخصات فنی، تصاویر باکیفیت و ثبت سفارش مستقیم محصول در ربات تلگرام فروشگاه آرایشی و بهداشتی ذوالفقاری." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-page="product">
+
+  <!-- Sticky Glass Header -->
+  <header class="site-header">
+    <div class="container header-main">
+      <div style="display:flex;align-items:center;gap:10px;flex-shrink:0;">
+        <button type="button" class="mobile-menu-btn" data-menu-open aria-label="باز کردن منو">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+        <a href="index.html" class="brand-link">
+          <div class="brand-mark"><span class="material-symbols-outlined" style="font-size:24px" aria-hidden="true">spa</span></div>
+          <div class="brand-text">
+            <span class="brand-name">آرایشی و بهداشتی ذوالفقاری</span>
+            <span class="brand-en">Zolfaghari Beauty</span>
+          </div>
+        </a>
+      </div>
+
+      <form role="search" data-search-form class="search-form">
+        <button type="submit" class="search-submit" aria-label="جستجو"><span class="material-symbols-outlined" aria-hidden="true">search</span></button>
+        <input type="search" class="search-input" aria-label="جستجو در محصولات" placeholder="جستجوی نام محصول یا برند..." />
+      </form>
+
+      <div class="header-actions">
+        <a href="tel:09133151783" class="btn btn-outline hide-mobile tabular-nums">
+          <span class="material-symbols-outlined" style="color:var(--primary);font-size:18px" aria-hidden="true">call</span>
+          <span>۰۹۱۳۳۱۵۱۷۸۳</span>
+        </a>
+        <a href="https://t.me/ArayeshiBahdashtiZolfagharibot" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">send</span>
+          <span>ربات سفارش تلگرام</span>
+        </a>
+      </div>
+    </div>
+
+    <nav class="header-nav" aria-label="منوی اصلی">
+      <div class="container nav-inner">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link"><span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">home</span><span>صفحه اصلی</span></a></li>
+          <li><a href="products.html" class="nav-link active"><span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">apps</span><span>همه محصولات</span></a></li>
+          <li><a href="products.html?filter=discount" class="nav-link"><span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">local_offer</span><span>تخفیف‌ها</span></a></li>
+          <li><a href="about.html" class="nav-link">درباره ما</a></li>
+          <li><a href="contact.html" class="nav-link">تماس با ما</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section-tight" data-product-detail-root>
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="مسیر صفحه">
+      <a href="index.html">صفحه اصلی</a>
+      <span>/</span>
+      <a href="products.html" data-bc-cat>ابزارهای برقی زیبایی</a>
+      <span>/</span>
+      <span class="current" data-bc-name>سشوار حرفه‌ای یونی ۲۴۰۰ وات رزگلد</span>
+    </nav>
+
+    <!-- Product Gallery & Info Grid -->
+    <section class="detail-grid">
+      <!-- Gallery -->
+      <div>
+        <div class="gallery-main" id="gallery-main-frame" title="برای بزرگ‌نمایی کلیک کنید">
+          <img id="main-product-img" src="assets/images/prod-hairdryer.jpg" alt="سشوار حرفه‌ای یونی ۲۴۰۰ وات رزگلد" />
+          <span class="badge badge-discount product-badge-pos tabular-nums" id="main-product-badge">۱۸٪ تخفیف</span>
+          <span class="gallery-zoom-hint" aria-hidden="true">
+            <span class="material-symbols-outlined" style="font-size:20px">zoom_in</span>
+          </span>
+        </div>
+        <div class="gallery-thumbs" id="gallery-thumbs"></div>
+      </div>
+
+      <!-- Product Details Panel -->
+      <div class="detail-panel">
+        <div class="detail-badges">
+          <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;">
+            <span class="badge badge-lilac" data-p-brand>برند: پرومکس (Promax)</span>
+            <span class="badge badge-soft" data-p-cat>دسته: سشوار</span>
+          </div>
+          <span class="badge badge-success" data-p-stock>
+            <span class="material-symbols-outlined" style="font-size:15px" aria-hidden="true">check_circle</span>
+            <span>موجود در فروشگاه</span>
+          </span>
+        </div>
+
+        <h1 class="detail-title" data-p-title>سشوار حرفه‌ای یونی ۲۴۰۰ وات رزگلد</h1>
+
+        <p class="detail-desc" data-p-desc>مجهز به موتور AC سنگین با دوام بالا، فناوری تولید یون منفی برای جلوگیری از وز شدن مو، تنظیم ۳ حالت دما و ۲ سرعت باد به همراه دکمه باد سرد فوری و ۲ سری متمرکزکننده.</p>
+
+        <!-- Price Box -->
+        <div class="price-box">
+          <div>
+            <span class="price-box-label">قیمت به‌روزرسانی‌شده:</span>
+            <div class="price-box-values">
+              <span class="price-big tabular-nums" data-p-price>۳,۱۵۰,۰۰۰ تومان</span>
+              <span class="price-old tabular-nums" data-p-old-price style="font-size:14.5px;">۳,۸۵۰,۰۰۰ تومان</span>
+            </div>
+          </div>
+          <span class="badge badge-out tabular-nums" data-p-savings>۷۰۰,۰۰۰ تومان تخفیف</span>
+        </div>
+
+        <!-- Quantity Selector -->
+        <div class="qty-row">
+          <div style="display:flex;align-items:center;gap:12px;">
+            <span style="font-size:14px;font-weight:600;color:var(--text-muted);">تعداد:</span>
+            <div class="qty-control">
+              <button type="button" class="qty-btn" id="qty-minus" aria-label="کاهش تعداد">−</button>
+              <span class="qty-value tabular-nums" id="qty-value">۱</span>
+              <button type="button" class="qty-btn" id="qty-plus" aria-label="افزایش تعداد">+</button>
+            </div>
+          </div>
+          <span class="tabular-nums" id="qty-total" style="font-size:14.5px;font-weight:700;color:var(--text);">جمع: ۳,۱۵۰,۰۰۰ تومان</span>
+        </div>
+
+        <!-- Actions -->
+        <div class="detail-actions">
+          <button type="button" class="btn btn-primary btn-lg" id="detail-order-btn">
+            <span class="material-symbols-outlined" aria-hidden="true">send</span>
+            <span>ثبت سفارش در ربات تلگرام</span>
+          </button>
+          <a href="tel:09133151783" class="btn btn-outline btn-lg">
+            <span class="material-symbols-outlined" style="color:var(--primary)" aria-hidden="true">call</span>
+            <span>تماس</span>
+          </a>
+        </div>
+
+        <!-- Specs -->
+        <div class="specs-section">
+          <h2>مشخصات فنی</h2>
+          <dl class="specs-grid" data-p-specs></dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Similar Products -->
+    <section class="section">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">محصولات مشابه</h2>
+          <p class="section-subtitle">سایر پیشنهادهای محبوب فروشگاه ذوالفقاری</p>
+        </div>
+        <a href="products.html" class="btn btn-ghost">
+          <span>همه محصولات</span>
+          <span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">arrow_back</span>
+        </a>
+      </div>
+      <div class="products-grid" data-similar-grid></div>
+    </section>
+  </main>
+
+  <!-- Full Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand-row">
+          <div class="footer-logo"><span class="material-symbols-outlined" aria-hidden="true">spa</span></div>
+          <span style="font-size:17px;font-weight:800;">فروشگاه آرایشی و بهداشتی ذوالفقاری</span>
+        </div>
+        <p>Zolfaghari Beauty — مرجع تخصصی محصولات آرایشی، مراقبت پوست و مو، عطر و ابزارهای برقی زیبایی.</p>
+      </div>
+      <div class="footer-col">
+        <h3>صفحات فروشگاه</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">صفحه اصلی</a></li>
+          <li><a href="products.html">همه محصولات</a></li>
+          <li><a href="about.html">درباره ما</a></li>
+          <li><a href="contact.html">تماس با ما</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>دسته‌بندی‌ها</h3>
+        <ul class="footer-links">
+          <li><a href="products.html?cat=makeup">لوازم آرایشی</a></li>
+          <li><a href="products.html?cat=skincare">مراقبت پوست و صورت</a></li>
+          <li><a href="products.html?cat=hair-dryer">سشوار و اتو مو</a></li>
+          <li><a href="products.html?cat=perfume">عطر و ادکلن</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>تماس و پشتیبانی</h3>
+        <ul class="footer-links">
+          <li><a href="tel:09133151783" class="tabular-nums"><span class="material-symbols-outlined" style="color:var(--primary);font-size:18px" aria-hidden="true">call</span><span>۰۹۱۳۳۱۵۱۷۸۳</span></a></li>
+          <li><a href="https://t.me/ArayeshiBahdashtiZolfagharibot" target="_blank" rel="noopener noreferrer" style="color:var(--primary);font-weight:600;"><span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">send</span><span>ربات سفارش تلگرام</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© ۱۴۰۵ فروشگاه آرایشی و بهداشتی ذوالفقاری (Zolfaghari Beauty) — تمامی حقوق محفوظ است.</div>
+  </footer>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="دسترسی سریع موبایل">
+    <a href="index.html" class="bottom-nav-link"><span class="material-symbols-outlined" aria-hidden="true">home</span><span>خانه</span></a>
+    <a href="products.html" class="bottom-nav-link active"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">grid_view</span><span>محصولات</span></a>
+    <a href="products.html?filter=discount" class="bottom-nav-link"><span class="material-symbols-outlined" aria-hidden="true">local_offer</span><span>تخفیف‌ها</span></a>
+    <a href="contact.html" class="bottom-nav-link"><span class="material-symbols-outlined" aria-hidden="true">support_agent</span><span>پشتیبانی</span></a>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="drawer-backdrop" id="zb-drawer-backdrop"></div>
+  <aside class="mobile-drawer" id="zb-mobile-drawer" aria-label="منوی موبایل">
+    <div class="drawer-header">
+      <span style="font-weight:800;font-size:16px;">آرایشی ذوالفقاری</span>
+      <button type="button" class="drawer-close" data-menu-close aria-label="بستن منو"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+    </div>
+    <div class="drawer-body">
+      <nav class="drawer-nav">
+        <a href="index.html" class="drawer-link"><span class="material-symbols-outlined" aria-hidden="true">home</span><span>صفحه اصلی</span></a>
+        <a href="products.html" class="drawer-link"><span class="material-symbols-outlined" aria-hidden="true">apps</span><span>همه محصولات</span></a>
+        <a href="about.html" class="drawer-link"><span class="material-symbols-outlined" aria-hidden="true">info</span><span>درباره ما</span></a>
+        <a href="contact.html" class="drawer-link"><span class="material-symbols-outlined" aria-hidden="true">call</span><span>تماس با ما</span></a>
+      </nav>
+      <div>
+        <p class="drawer-section-title">دسته‌بندی‌ها</p>
+        <div class="drawer-cats" data-drawer-cats></div>
+      </div>
+    </div>
+  </aside>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
